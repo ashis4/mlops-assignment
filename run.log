@@ -1,0 +1,16 @@
+2026-04-23 11:07:18,776 - INFO - Job started
+2026-04-23 11:07:18,778 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 11:07:18,798 - ERROR - Error occurred: CSV error: Missing 'close' column
+2026-04-23 11:14:22,983 - INFO - Job started
+2026-04-23 11:14:22,985 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 11:14:23,006 - ERROR - Error occurred: CSV error: Missing 'close' column
+2026-04-23 11:15:43,785 - INFO - Job started
+2026-04-23 11:15:43,786 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 11:15:43,812 - ERROR - Error occurred: CSV error: Missing 'close' column
+2026-04-23 11:19:50,410 - INFO - Job started
+2026-04-23 11:19:50,410 - INFO - Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+2026-04-23 11:19:50,425 - INFO - Rows loaded: 10000
+2026-04-23 11:19:50,430 - INFO - Rolling mean calculated
+2026-04-23 11:19:50,431 - INFO - Signal generated
+2026-04-23 11:19:50,432 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.0, 'latency_ms': 21, 'seed': 42, 'status': 'success'}
+2026-04-23 11:19:50,432 - INFO - Job completed successfully
